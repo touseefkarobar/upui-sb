@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.0.14](https://github.com/Karobar-Solutions-LLC/PAC-Universal-Plugin-UI/compare/v1.0.13...v1.0.14) (2026-11-20)
+
+
+### Features
+
+* add global settings icon customization to MainHeader and PluginSelector ([1648b7b](https://github.com/Karobar-Solutions-LLC/PAC-Universal-Plugin-UI/commit/1648b7b90d939cab84f236fdcd31248f4435e134))
+
 ### [1.0.13](https://github.com/Karobar-Solutions-LLC/PAC-Universal-Plugin-UI/compare/v1.0.12...v1.0.13) (2026-10-23)
 
 ### [1.0.12](https://github.com/Karobar-Solutions-LLC/PAC-Universal-Plugin-UI/compare/v1.0.11...v1.0.12) (2026-10-05)
