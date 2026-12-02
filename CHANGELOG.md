@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.0.15](https://github.com/Karobar-Solutions-LLC/PAC-Universal-Plugin-UI/compare/v1.0.14...v1.0.15) (2026-12-02)
+
+
+### Bug Fixes
+
+* update security message for temporary support access clarification ([e5ef9a6](https://github.com/Karobar-Solutions-LLC/PAC-Universal-Plugin-UI/commit/e5ef9a6de37539170841d96d3c7a7379c81c0916))
+
 ### [1.0.14](https://github.com/Karobar-Solutions-LLC/PAC-Universal-Plugin-UI/compare/v1.0.13...v1.0.14) (2026-11-20)
 
 
